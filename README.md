@@ -2,6 +2,10 @@
 
 # Laravel Go US Privacy Opt-Out
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-us-privacy-opt-out?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-us-privacy-opt-out/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-us-privacy-opt-out/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-us-privacy-opt-out/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-us-privacy-opt-out?style=flat-square)](LICENSE.md)
+
 US state privacy opt-outs for [Laravel for Go](https://go.laravel.com): an append-only ledger of the consumer's opt-outs of sale, targeted advertising and profiling, and of their consent to (or opt-out of) sensitive data processing, for users and anonymous visitors, with the consumer's state; Global Privacy Control honored where the state law requires it; `Allows` per state rules from [laravel-go-us-privacy](https://github.com/jeffersongoncalves/laravel-go-us-privacy); an optional `POST` endpoint and claiming a visitor's choices on login.
 
 Go port of [jeffersongoncalves/laravel-us-privacy-opt-out](https://github.com/jeffersongoncalves/laravel-us-privacy-opt-out).
